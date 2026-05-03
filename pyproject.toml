@@ -1,0 +1,5 @@
+[project]
+name = "argus-core"
+version = "1.8.0"
+description = "ARGUS Core V1.8 - US stock scanner with intraday validation and chart view"
+requires-python = ">=3.10"

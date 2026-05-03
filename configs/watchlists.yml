@@ -1,0 +1,58 @@
+watchlists:
+  ai_semiconductor:
+    - NVDA
+    - AMD
+    - AVGO
+    - TSM
+    - ASML
+    - ARM
+    - MU
+    - QCOM
+    - MRVL
+    - SMCI
+    - LRCX
+    - AMAT
+  ai_software:
+    - MSFT
+    - GOOGL
+    - META
+    - AMZN
+    - PLTR
+    - SNOW
+    - CRWD
+    - DDOG
+    - NET
+    - NOW
+    - ORCL
+    - CRM
+  high_growth:
+    - TSLA
+    - SHOP
+    - COIN
+    - UBER
+    - RBLX
+    - SOFI
+    - HOOD
+    - SE
+    - MELI
+    - ELF
+  megacap_quality:
+    - AAPL
+    - MSFT
+    - GOOGL
+    - META
+    - AMZN
+    - NVDA
+    - AVGO
+    - COST
+  default_us_growth:
+    - NVDA
+    - AMD
+    - PLTR
+    - AVGO
+    - TSM
+    - MSFT
+    - META
+    - GOOGL
+    - AMZN
+    - TSLA

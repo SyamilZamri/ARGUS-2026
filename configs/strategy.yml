@@ -1,0 +1,21 @@
+strategy:
+  name: US Growth Momentum V1.2
+  objective: Find liquid US growth stocks with trend, momentum, volume confirmation, and controlled downside risk.
+  buy_watch_threshold: 72
+  watch_threshold: 55
+  wait_threshold: 35
+  preferred_rsi_min: 55
+  preferred_rsi_max: 72
+  extended_rsi: 78
+  min_liquidity_volume: 5000000
+  high_rel_volume: 1.5
+  theme_keywords:
+    - semiconductor
+    - semiconductors
+    - artificial intelligence
+    - software
+    - technology
+    - cloud
+    - cybersecurity
+    - data
+    - internet
